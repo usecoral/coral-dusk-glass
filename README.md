@@ -2,9 +2,9 @@
 
 The Dusk theme with a see-through terminal over a violet-to-navy glow, in a framed pane with rounded corners.
 
-![Dusk Glass in Coral Terminal](preview.png)
+![Coral Terminal on Dusk Glass](preview.png)
 
-A layout for [Coral Terminal](https://usecoral.app). The picture is drawn by Coral from these files, with sample agents.
+A layout for [Coral Terminal](https://usecoral.app). A real screenshot of Coral Terminal on Dusk Glass, with Coral's sample projects.
 
 ## Install
 
