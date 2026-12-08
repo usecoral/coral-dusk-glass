@@ -1,0 +1,17 @@
+{
+  "name": "dusk-glass", "api": 2,
+  "title": "Dusk Glass",
+  "root": { "id": "root", "type": "row", "theme": "dusk", "terminal_padding": [14,12], "terminal_opacity": 0.45, "children": [
+    { "id": "sidebar", "type": "block", "content": "coral/sidebar" },
+    { "id": "work", "type": "column", "children": [
+      { "id": "bar", "type": "block", "content": "coral/topbar" },
+      { "id": "work-body", "type": "row", "children": [
+        { "id": "main", "type": "block", "pane": {"background":{"angle":150,"gradient":["#3b2a66","#12203f"]},"border":{"color":"hairline","width":1},"focus":{"color":"accent","width":1},"gap":8,"lone":true,"radius":12}, "content": "coral/canvas" },
+        { "id": "inspector", "type": "block", "content": "coral/inspector" } ] } ] } ] },
+  "sidebar": ["coral/project-header", "coral/new-agent", "coral/overview", "coral/tabs", "coral/projects"],
+  "topbar": {
+    "leading": ["coral/sidebar-toggle"],
+    "center": ["coral/search"],
+    "trailing": ["coral/pick", "coral/updates", "coral/usage", "coral/needs-you", "coral/servers", "coral/connections", "coral/inspector-toggle"]
+  }
+}
